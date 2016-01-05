@@ -49,14 +49,6 @@ $("#formContainer").emapForm({
 </tr>
 </table>
 
-|| 名称  || 描述 || 类型 || 默认值 || 备注 ||
-|| --    || --   || --   || --     || --   ||
-|| root || emap上下文路径 || String || -- || -- ||
-|| data || 表单字段数据pageMeta || Object || -- || 一般由 `getModel()` 得到 ||
-|| readonly    || 是否为只读表单 || Boolean || false || -- ||
-|| rows || 渲染表单的列数 || Int || 2 || 只能为（1，2，3） ||
-
-
 ##API
 ###getValue
 
