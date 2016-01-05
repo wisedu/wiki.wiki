@@ -85,6 +85,7 @@ $("#formContainer").emapForm("getValue");
 给表单的指定字段赋值
 
 参数: 
+
 json的 `key` 为表单字段的 `name`,  `value`为表单字段的值。
 ```javascript
 var value = {
