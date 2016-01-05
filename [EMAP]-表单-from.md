@@ -34,9 +34,17 @@ $("#formContainer").emapForm({
 </tr>
 <tr>
     <td>root</td> <td>emap上下文路径</td> <td>String</td> <td>--</td> <td>--</td>
+</tr>
+<tr>
     <td>data</td> <td>表单字段数据pageMeta</td> <td>Object</td> <td>--</td> <td>一般由 `getModel()` 得到</td>
+</tr>
+<tr>
     <td>readonly</td> <td>emap上下文路径</td> <td>String</td> <td>--</td> <td>--</td>
+</tr>
+<tr>
     <td>root</td> <td>是否为只读表单</td> <td>Boolean</td> <td>false</td> <td>--</td>
+</tr>
+<tr>
     <td>rows</td> <td>渲染表单的列数</td> <td>Int</td> <td>2</td> <td>只能为（1，2，3）</td>
 </tr>
 </table>
