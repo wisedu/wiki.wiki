@@ -28,6 +28,19 @@ $("#formContainer").emapForm({
 ```
 ##options
 
+<table>
+<tr>
+    <th>名称</th> <th>描述</th> <th>类型</th> <th>默认值</th> <th>备注</th>
+</tr>
+<tr>
+    <td>root</td> <td>emap上下文路径</td> <td>String</td> <td>--</td> <td>--</td>
+    <td>data</td> <td>表单字段数据pageMeta</td> <td>Object</td> <td>--</td> <td>一般由 `getModel()` 得到</td>
+    <td>readonly</td> <td>emap上下文路径</td> <td>String</td> <td>--</td> <td>--</td>
+    <td>root</td> <td>是否为只读表单</td> <td>Boolean</td> <td>false</td> <td>--</td>
+    <td>rows</td> <td>渲染表单的列数</td> <td>Int</td> <td>2</td> <td>只能为（1，2，3）</td>
+</tr>
+</table>
+
 || 名称  || 描述 || 类型 || 默认值 || 备注 ||
 || --    || --   || --   || --     || --   ||
 || root || emap上下文路径 || String || -- || -- ||
@@ -86,14 +99,6 @@ $("#formContainer").emapForm("setValue", value);
 ```
 --
 ```
-<table>
-<tr>
-<th>1</th><th>1</th>
-</tr>
-<tr>
-<td>1</td><td>1</td>
-</tr>
-</table>
 
 
 
