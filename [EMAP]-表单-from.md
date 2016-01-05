@@ -26,7 +26,10 @@ $("#formContainer").emapForm({
     rows : 2
 });
 ```
-##options
+
+##API
+
+####Properties
 
 <table>
 <tr>
@@ -39,7 +42,7 @@ $("#formContainer").emapForm({
     <td>data</td> <td>表单字段数据pageMeta</td> <td>Object</td> <td>--</td> <td>一般由 `getModel()` 得到</td>
 </tr>
 <tr>
-    <td>readonly</td> <td>emap上下文路径</td> <td>String</td> <td>--</td> <td>--</td>
+    <td>readonly</td> <td>表单是否可读</td> <td>Boolean</td> <td>false</td> <td>--</td>
 </tr>
 <tr>
     <td>root</td> <td>是否为只读表单</td> <td>Boolean</td> <td>false</td> <td>--</td>
@@ -49,8 +52,11 @@ $("#formContainer").emapForm({
 </tr>
 </table>
 
-##API
-###getValue
+####Events
+    --
+
+####Methods
+- **getValue**
 
 获取表单数据,返回序列化的表单每个字段的数据
 
@@ -74,7 +80,7 @@ $("#formContainer").emapForm("getValue");
 }
 ```
 
-###setValue
+- **setValue**
 给表单的指定字段赋值
 
 参数: 
