@@ -45,9 +45,6 @@ $("#formContainer").emapForm({
     <td>readonly</td> <td>表单是否可读</td> <td>Boolean</td> <td>false</td> <td>--</td>
 </tr>
 <tr>
-    <td>root</td> <td>是否为只读表单</td> <td>Boolean</td> <td>false</td> <td>--</td>
-</tr>
-<tr>
     <td>rows</td> <td>渲染表单的列数</td> <td>Int</td> <td>2</td> <td>只能为（1，2，3）</td>
 </tr>
 </table>
