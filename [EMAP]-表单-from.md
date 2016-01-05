@@ -56,7 +56,7 @@ $("#formContainer").emapForm({
     --
 
 ####Methods
-- **getValue**
+#####getValue
 
 获取表单数据,返回序列化的表单每个字段的数据
 
@@ -80,7 +80,7 @@ $("#formContainer").emapForm("getValue");
 }
 ```
 
-- **setValue**
+#####setValue
 
 给表单的指定字段赋值
 
