@@ -7,23 +7,30 @@ Tags: jqx emap
 [TOC]
 
 ##概述
-对接EMAP的表单渲染组件。
+对接EMAP的下拉树组件，包含同步 和 异步 两种调用方式。
 
 ##示例demo
 
 ####html
 ```html
-<div id="formContainer"></div>
+<div id="dropdownTree"></div>
 ```
-####js
+####js 同步树调用方式
 ```javascript
-var datamodel = DX_EMAP_SERV.getModel(DX_CONFIG.REMINDER, "reminder", "form");
+var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA);
 
-$("#formContainer").emapForm({
-    root : contextPath,
-    data : datamodel,
-    readonly : false,
-    rows : 2
+$("#dropdownTree").emapDropdownTree({
+    checkboxes:true,
+    datas: tree_data
+});
+```
+
+####js 异步树调用方式
+```javascript
+$("#dropdownTree").emapDropdownTree({
+    checkboxes:true,
+    url: DX_CONFIG.ASYNC_TREE_DATA,
+    params:{}
 });
 ```
 
@@ -94,7 +101,6 @@ $("#formContainer").emapForm("setValue", value);
 ```
 --
 ```
-
 
 
 
