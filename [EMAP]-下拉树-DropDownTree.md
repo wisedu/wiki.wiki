@@ -40,10 +40,10 @@ $("#dropdownTree").emapDropdownTree({
 
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
-| root | emap上下文路径 | String | -- | -- |
-| data | 表单字段数据pageMeta | Object | -- | 一般由 `getModel()` 得到 |
-| readonly   | 是否为只读表单 | Boolean | false | -- |
-| rows | 渲染表单的列数 | Int | 2 | 只能为（1，2，3） |
+| checkboxes | 单选框 | Boolean | -- | -- |
+| url | 异步数据源地址 | String | -- | 一般从EMAP字典表模型配置中得到 |
+| params | 异步调用参数 | Object | -- | -- |
+| datas | 同步树，数据 | Array | [] | 树型结构[{id:"",name:"",pId:""}] |
 
 
 ####Events
@@ -52,7 +52,6 @@ $("#dropdownTree").emapDropdownTree({
 ####Methods
 #####getValue
 
-获取表单数据,返回序列化的表单每个字段的数据
 
 参数:
 ```
@@ -101,6 +100,5 @@ $("#formContainer").emapForm("setValue", value);
 ```
 --
 ```
-
 
 
