@@ -63,7 +63,7 @@ $("#formContainer").emapRepeater("getValue");
 
 #####setValue
 
-给表单的指定字段赋值
+给指定字段赋值
 
 参数: 
 
