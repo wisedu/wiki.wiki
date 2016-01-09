@@ -54,7 +54,7 @@ $("#repeater").emapRepeater({
 
 调用:
 ```javascript
-$("#formContainer").emapForm("getValue");
+$("#formContainer").emapRepeater("getValue");
 ```
 返回:
 ```javascript
@@ -87,7 +87,7 @@ var value = {
 
 调用:
 ```javascript
-$("#formContainer").emapForm("setValue", value);
+$("#formContainer").emapRepeater("setValue", value);
 ```
 
 返回:
