@@ -60,7 +60,7 @@ $("#dropdownTree").emapDropdownTree({
 
 调用:
 ```javascript
-$("#formContainer").emapForm("getValue");
+$("#dropdownTree").emapDropdownTree().data("values");
 ```
 返回:
 ```javascript
