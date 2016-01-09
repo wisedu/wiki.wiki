@@ -58,13 +58,7 @@ $("#formContainer").emapRepeater("getValue");
 ```
 返回:
 ```javascript
-{
-    "name01" : "value01",
-    "name02" : "value02",
-    "name03" : "value03",
-    "name04" : "value04",
-    ...
-}
+["value01","value02","value03",value04", ...]
 ```
 
 #####setValue
@@ -75,19 +69,13 @@ $("#formContainer").emapRepeater("getValue");
 
 json的 `key` 为表单字段的 `name`,  `value`为表单字段的值。
 ```javascript
-var value = {
-    "name01" : "value01",
-    "name02" : "value02",
-    "name03" : "value03",
-    "name04" : "value04",
-...
-};
+var values = ["value01","value02","value03",value04", ...];
 ```
     
 
 调用:
 ```javascript
-$("#formContainer").emapRepeater("setValue", value);
+$("#formContainer").emapRepeater("setValue", values);
 ```
 
 返回:
