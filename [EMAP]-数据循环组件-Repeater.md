@@ -17,12 +17,14 @@ Tags: jqx emap
 ```
 ####js 同步树调用方式
 ```javascript
-var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA);
+$("#repeater").emapRepeater({
+    align:'horizontal', 
+    url : DX_CONFIG.LIST_DATA, 
+    render : function(itemDOM, data) {
+        $(itemDOM).append("<label>" + data.name + "</label>");
+    });
+}});
 
-$("#dropdownTree").emapDropdownTree({
-    checkboxes:true,
-    datas: tree_data
-});
 ```
 
 
@@ -92,4 +94,3 @@ $("#formContainer").emapForm("setValue", value);
 ```
 --
 ```
-
