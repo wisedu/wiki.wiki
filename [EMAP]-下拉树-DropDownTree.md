@@ -64,18 +64,15 @@ $("#dropdownTree").emapDropdownTree().data("values");
 ```
 返回:
 ```javascript
-{
-    "name01" : "value01",
-    "name02" : "value02",
-    "name03" : "value03",
-    "name04" : "value04",
-    ...
-}
+[{
+    "label" : "label01",
+    "value" : "value01"
+}]
 ```
 
 #####setValue
 
-给表单的指定字段赋值
+给下拉树赋值
 
 参数: 
 
