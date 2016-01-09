@@ -34,8 +34,8 @@ $("#repeater").emapRepeater({
 
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
-| align | 单选框 | Boolean | -- | -- |
-| url | 异步数据源地址 | String | -- | 一般从EMAP字典表模型配置中得到 |
+| align | 对齐方式 | horizontal/vertical | -- | -- |
+| url | 异步数据源地址 | String | -- | 从EMAP动作中获取 |
 | params | 异步调用参数 | Object | -- | -- |
 | render | 渲染函数 | Function | -- | 返回参数：itemDOM, data |
 
