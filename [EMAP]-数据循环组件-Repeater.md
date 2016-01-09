@@ -15,7 +15,7 @@ Tags: jqx emap
 ```html
 <div id="repeater"></div>
 ```
-####js 同步树调用方式
+####使用方式
 ```javascript
 $("#repeater").emapRepeater({
     align:'horizontal', 
@@ -34,10 +34,10 @@ $("#repeater").emapRepeater({
 
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
-| checkboxes | 单选框 | Boolean | -- | -- |
+| align | 单选框 | Boolean | -- | -- |
 | url | 异步数据源地址 | String | -- | 一般从EMAP字典表模型配置中得到 |
 | params | 异步调用参数 | Object | -- | -- |
-| datas | 同步树，数据 | Array | [] | 树型结构[{id:"",name:"",pId:""}] |
+| render | 渲染函数 | Function | -- | 返回参数：itemDOM, data |
 
 
 ####Events
