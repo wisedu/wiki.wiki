@@ -79,18 +79,15 @@ $("#dropdownTree").emapDropdownTree().data("values");
 json的 `key` 为表单字段的 `name`,  `value`为表单字段的值。
 ```javascript
 var value = {
-    "name01" : "value01",
-    "name02" : "value02",
-    "name03" : "value03",
-    "name04" : "value04",
-...
+    "value" : "value01",
+    "display" : "中文值01"
 };
 ```
     
 
 调用:
 ```javascript
-$("#formContainer").emapForm("setValue", value);
+$("#formContainer").emapDropdownTree("setValue", value);
 ```
 
 返回:
