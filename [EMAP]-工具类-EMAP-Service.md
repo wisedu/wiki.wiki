@@ -35,7 +35,7 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 
 参数:
 ```
-url：访问地址
+url：访问地址。如：
 ```
 
 调用:
@@ -71,7 +71,7 @@ var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
 ```
 
-#####setValue
+#####getData
 
 给下拉树赋值
 
