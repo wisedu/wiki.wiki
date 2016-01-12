@@ -11,7 +11,7 @@ DX_EMAP_SERV 命名空间下，一组针对EMAP数据访问的工具类
 
 ##示例demo
 
-####js 同步树调用方式
+####js 调用方式
 ```javascript
 //获取字典表数据
 var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
