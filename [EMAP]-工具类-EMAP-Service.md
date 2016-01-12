@@ -29,8 +29,7 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 
 ##API
 
-####Methods
-#####getCode
+####getCode
 
 
 参数:
@@ -71,7 +70,7 @@ var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
 ```
 
-#####getData
+####getData
 
 获取表数据
 
@@ -126,7 +125,7 @@ var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARA
 ```
 
 
-#####getModel
+####getModel
 
 获取动作模型
 
