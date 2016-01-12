@@ -124,3 +124,54 @@ var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARA
     "BM": null
 }]
 ```
+
+
+#####getModel
+
+获取动作模型
+
+参数: 
+
+```
+1. pagePath：访问地址。如：ssrcglapp/*default/xqglywh/V_SS_ZS_XQGLY_QUERY.do
+1. actionID：动作编号。
+1. TYPE：用途，针对不同用途获取模型定义，可选项：form / grid / search
+```
+    
+
+调用:
+```javascript
+var table_data = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
+```
+
+返回:
+```
+[{
+    "name": "WIDs",
+    "dataType": "String",
+    "caption": "WID",
+    "dataSize": 40,
+    "hidden": true
+}, {
+    "name": "HDBH",
+    "dataType": "String",
+    "caption": "活动编号",
+    "grid.hidden": true,
+    "rows" : 2,
+    "dataSize": 40
+}, {
+    "name": "XM",
+    "dataType": "String",
+    "caption": "姓名",
+    "quickSearch": true,
+    "dataSize": 120
+}, {
+    "name": "XX",
+    "dataType": "String",
+    "caption": "学校",
+    "xtype" : "select",
+    "url" : "./mock/select.json",
+    "quickSearch": true,
+    "dataSize": 120
+}]
+```
