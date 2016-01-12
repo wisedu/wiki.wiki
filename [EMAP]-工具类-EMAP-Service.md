@@ -35,7 +35,7 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 
 参数:
 ```
-url：访问地址。如：
+1. url：访问地址。如：/ssxtweb/code/2eac9654-d335-4449-9ab0-42a32a3a0fda.do
 ```
 
 调用:
@@ -73,25 +73,54 @@ var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
 #####getData
 
-给下拉树赋值
+获取表数据
 
 参数: 
 
-json的 `key` 为表单字段的 `name`,  `value`为表单字段的值。
-```javascript
-var value = {
-    "value" : "value01",
-    "display" : "中文值01"
-};
+```
+1. pagePath：访问地址。如：ssrcglapp/*default/xqglywh/V_SS_ZS_XQGLY_QUERY.do
+1. actionID：动作编号。
+1. QUERY_PARAMS：查询参数。如：{pageSize:15, pageNumber:1}
+
 ```
     
 
 调用:
 ```javascript
-$("#formContainer").emapDropdownTree("setValue", value);
+var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
 ```
 
 返回:
 ```
---
+[{
+    "WID": "4224426d287d4ec68a1ba60d39a9b5d5",
+    "XX": "1",
+    "LXDH": "11111111111",
+    "ZC": null,
+    "SHZT": 0,
+    "XM": "1",
+    "SFCY": null,
+    "NL": null,
+    "ZW": null,
+    "DZYX": "e@e.e",
+    "SHZT_DISPLAY": "审核中",
+    "HDBH": "1430460f87dd4940855d99aca51b714d",
+    "SFCY_DISPLAY": "",
+    "BM": null
+}, {
+    "WID": "1d3432d91b2d48bc978e5997c37e1425",
+    "XX": "2",
+    "LXDH": "11111111111",
+    "ZC": null,
+    "SHZT": 0,
+    "XM": "2",
+    "SFCY": null,
+    "NL": null,
+    "ZW": null,
+    "DZYX": "e@e.e",
+    "SHZT_DISPLAY": "审核中",
+    "HDBH": "1430460f87dd4940855d99aca51b714d",
+    "SFCY_DISPLAY": "",
+    "BM": null
+}]
 ```
