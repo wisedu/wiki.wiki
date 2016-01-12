@@ -200,3 +200,61 @@ var table_data = DX_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
 ```
 与getModel返回值相同
 ```
+
+
+####getPageMeta
+
+获取页面模型
+
+参数: 
+
+```
+pagePath：访问地址。如：ssrcglapp/*default/xqglywh/V_SS_ZS_XQGLY_QUERY.do
+```
+    
+
+调用:
+```javascript
+var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
+```
+
+返回:
+```json
+{
+    "datas": {},
+    "models": [{
+        "name": "jsfdhdsyme",
+        "url": "jsfdhdgl\/jsfdhdsyme.do",
+        "controls": [{
+            "name": "HDBH",
+            "dataType": "String",
+            "caption": "活动编号"
+        }, {
+            "name": "ME",
+            "dataType": "int",
+            "caption": "剩余名额"
+        }, {
+            "name": "YBMRS",
+            "dataType": "int",
+            "caption": "已报名人数"
+        }]
+    }, {
+        "name": "jsfdhdbm",
+        "url": "jsfdhdgl\/jsfdhdbm.do",
+        "controls": [{
+            "name": "WIDs",
+            "dataType": "String",
+            "caption": "WID",
+            "dataSize": 40,
+            "hidden": true
+        }, {
+            "name": "HDBH",
+            "dataType": "String",
+            "caption": "活动编号",
+            "grid.hidden": true,
+            "rows" : 2,
+            "dataSize": 40
+        }
+    }
+}
+```
