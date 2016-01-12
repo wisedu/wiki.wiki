@@ -254,7 +254,7 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
             "grid.hidden": true,
             "rows" : 2,
             "dataSize": 40
-        }
+        }]
     }
 }
 ```
