@@ -23,6 +23,9 @@ var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARA
 var TYPE = "form";//grid
 var model = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 
+//获取查询模型配置
+var search_model = DX_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
+
 //获取页面模型
 var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 ```
@@ -185,13 +188,12 @@ var table_data = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 ```
 1. pagePath：访问地址。如：ssrcglapp/*default/xqglywh/V_SS_ZS_XQGLY_QUERY.do
 1. actionID：动作编号。
-1. TYPE：用途，针对不同用途获取模型定义，可选项：search
 ```
     
 
 调用:
 ```javascript
-var table_data = DX_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
+var table_data = DX_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
 ```
 
 返回:
