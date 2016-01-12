@@ -255,6 +255,6 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
             "rows" : 2,
             "dataSize": 40
         }]
-    }
+    }]
 }
 ```
