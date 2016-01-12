@@ -21,7 +21,7 @@ var TYPE = "form";//grid
 var model = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 
 //获取页面模型
-var page_meta = 
+var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 
 //获取表数据
 var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
@@ -74,4 +74,3 @@ $("#formContainer").emapDropdownTree("setValue", value);
 ```
 --
 ```
-
