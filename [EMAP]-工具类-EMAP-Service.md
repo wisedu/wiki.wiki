@@ -42,7 +42,7 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 ```
 根据模型类型，有两种返回结构:
-```javascript
+```json
 //普通字典表
 [{
     "id":"DB", 
@@ -90,7 +90,7 @@ var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARA
 ```
 
 返回:
-```
+```json
 [{
     "WID": "4224426d287d4ec68a1ba60d39a9b5d5",
     "XX": "1",
@@ -144,7 +144,7 @@ var table_data = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 ```
 
 返回:
-```
+```json
 [{
     "name": "WIDs",
     "dataType": "String",
