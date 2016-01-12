@@ -45,14 +45,25 @@ var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 根据模型类型，有两种返回结构:
 ```javascript
 //普通字典表
-[
-    {"id":"DB", "name":"DB"},
-    {"id":"WebService", "name":"WebService"},
-    {"id":"XML", "name":"XML"},
-    {"id":"TDTMTX", "name":"特定提醒条目"},
-    {"id":"JSON", "name":"JSON"},
-    {"id":"NONE", "name":"无"}
-]
+[{
+    "id":"DB", 
+    "name":"DB"
+},{
+    "id":"WebService", 
+    "name":"WebService"
+},{
+    "id":"XML", 
+    "name":"XML"
+},{
+    "id":"TDTMTX", 
+    "name":"特定提醒条目"
+},{
+    "id":"JSON", 
+    "name":"JSON"
+},{
+    "id":"NONE", 
+    "name":"无"
+}]
 
 //树形字典表
 [{
