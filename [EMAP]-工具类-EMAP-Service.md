@@ -52,15 +52,6 @@ var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
     "id":"WebService", 
     "name":"WebService"
 },{
-    "id":"XML", 
-    "name":"XML"
-},{
-    "id":"TDTMTX", 
-    "name":"特定提醒条目"
-},{
-    "id":"JSON", 
-    "name":"JSON"
-},{
     "id":"NONE", 
     "name":"无"
 }]
