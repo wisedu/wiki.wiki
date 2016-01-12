@@ -26,19 +26,6 @@ var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARA
 
 ##API
 
-####Properties
-
-| 名称  | 描述 | 类型 | 默认值 | 备注 |
-| ---    | ---   | ---   | ---     | ---   |
-| checkboxes | 单选框 | Boolean | -- | -- |
-| url | 异步数据源地址 | String | -- | 一般从EMAP字典表模型配置中得到 |
-| params | 异步调用参数 | Object | -- | -- |
-| datas | 同步树，数据 | Array | [] | 树型结构[{id:"",name:"",pId:""}] |
-
-
-####Events
-    --
-
 ####Methods
 #####getModel
 
