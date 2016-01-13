@@ -6,7 +6,7 @@ Tags: jqx bh
 [TOC]
 
 ##概述
-按规范实现的对话框组件，其中封装了success,warning,danger三类常用的弹出框，引入必要的js和css后，调用bhDialogSuccess，bhDialogWarning，bhDialogDanger方法并传入options参数即可，options可识别的字段有{title,content,callback，buttons}
+按规范实现的对话框组件，其中封装了success,warning,danger三类常用的弹出框，引入必要的js和css后，调用bhDialogSuccess，bhDialogWarning，bhDialogDanger方法并传入options参数即可，options可识别的字段有{title,content,callback，buttons,width,height}
 
 **注意callback是在未传buttons时，点默认的高亮按钮时执行的回调函数，一旦传了buttons，即失效。**
 
