@@ -95,6 +95,62 @@ $("#formContainer").emapForm("setValue", value);
 --
 ```
 
+#####saveUpload
+
+将表单上传组件内的临时文件保存为正式文件（在表单提交前调用）
+
+参数: 
+
+    --    
+
+调用:
+```javascript
+$("#formContainer").emapForm("saveUpload");
+```
+
+返回:
+```
+--
+```
+
+#####showItem
+
+显示表单内的指定字段
+
+参数: 
+
+    表单name的字符串或数组   
+
+调用:
+```javascript
+var name = 'XXXX';
+$("#formContainer").emapForm("showItem", name);
+```
+
+返回:
+```
+--
+```
+
+#####hideItem
+
+隐藏表单内的指定字段
+
+参数: 
+
+    表单name的字符串或数组   
+
+调用:
+```javascript
+var name = 'XXXX';
+$("#formContainer").emapForm("hideItem", name);
+```
+
+返回:
+```
+--
+```
+
 
 
 
