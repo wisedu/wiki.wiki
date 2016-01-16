@@ -43,6 +43,7 @@ $('#tableContainer').emapdatatable(options);
 | params | 请求参数 | Object | {} | [必须] |
 | datamodel   | 需要展示的表格列字段 | Array | -- | [必须] 一般为emap返回的数据模型|
 | action | emap动作名 | String | -- | [必须] |
+| customColumns | 自定义表格列 | Array | -- | [选填] colIndex:该自定义位于表格第几列，从0开始；  colField: 自定义列作用的列模型字段； type: 自定义列类型，目前仅支持checkbox和link，chekcbox不可定义colField参数|
 | 其他参数 | jqxDataTable组件其他参数 |-- | -- | [选填] 请参见jqxDataTable官方api|
 
 
