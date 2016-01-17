@@ -7,27 +7,27 @@ Tags: jqx emap
 [TOC]
 
 ##概述
-DX_EMAP_SERV 命名空间下，一组针对EMAP数据访问的工具类
+WIS_EMAP_SERV 命名空间下，一组针对EMAP数据访问的工具类
 
 ##示例demo
 
 ####js 调用方式
 ```javascript
 //获取字典表数据
-var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
+var tree_data = WIS_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
 //获取表数据
-var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
+var table_data = WIS_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
 
 //获取动作模型配置
 var TYPE = "form";//grid
-var model = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
+var model = WIS_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 
 //获取查询模型配置
-var search_model = DX_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
+var search_model = WIS_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
 
 //获取页面模型
-var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
+var page_meta = WIS_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 ```
 
 ##API
@@ -42,7 +42,7 @@ var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 
 调用:
 ```javascript
-var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
+var tree_data = WIS_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 ```
 根据模型类型，有两种返回结构:
 ```json
@@ -89,7 +89,7 @@ var tree_data = DX_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
 调用:
 ```javascript
-var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
+var table_data = WIS_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
 ```
 
 返回:
@@ -143,7 +143,7 @@ var table_data = DX_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARA
 
 调用:
 ```javascript
-var table_data = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
+var table_data = WIS_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 ```
 
 返回:
@@ -193,7 +193,7 @@ var table_data = DX_EMAP_SERV.getModel(DX_CONFIG.PAGE_URL, "ActionID", TYPE);
 
 调用:
 ```javascript
-var table_data = DX_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
+var table_data = WIS_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
 ```
 
 返回:
@@ -215,7 +215,7 @@ pagePath：访问地址。如：ssrcglapp/*default/xqglywh/V_SS_ZS_XQGLY_QUERY.d
 
 调用:
 ```javascript
-var page_meta = DX_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
+var page_meta = WIS_EMAP_SERV.getPageMeta(DX_CONFIG.PAGE_URL);
 ```
 
 返回:
