@@ -39,7 +39,7 @@ $('#tableContainer').emapdatatable(options);
 
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
-| pk | 数据主键字段 | String | WID | --- |
+| pk | 数据主键字段 | String | WID | [选填] |
 | url | 请求表格数据的后台接口 | String | -- | [必须] |
 | params | 请求参数 | Object | {} | [必须] |
 | datamodel   | 需要展示的表格列字段 | Array | -- | [必须] 一般为emap返回的数据模型|
