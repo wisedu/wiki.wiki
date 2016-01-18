@@ -299,7 +299,7 @@ url
 $('#container').emapFileDownload({
     contextPath : contextPath,
     mode : 'file',
-    token : '1234567890
+    token : '1234567890'
 });
 ```
 
