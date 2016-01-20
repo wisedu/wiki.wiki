@@ -99,6 +99,8 @@ $('#jqxDropDownList').on('change', function (event)
         var label = item.label;
         var value = item.value;
         var code_param = WIS_EMAP_SERV.buildCodeSearchParam("XSBH",value);
+        $("#dropdown1").data("jsonparam", code_param);
+        $("#dropdown1").jqxDropDownList('source').dataBind();
     } 
 });
 ```
