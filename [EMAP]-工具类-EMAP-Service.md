@@ -16,6 +16,9 @@ WIS_EMAP_SERV 命名空间下，一组针对EMAP数据访问的工具类
 //获取字典表数据
 var tree_data = WIS_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
+//构建字典表查询参数
+var code_param = WIS_EMAP_SERV.buildCodeSearchParam("XSBH","3011222");
+
 //获取表数据
 var table_data = WIS_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
 
@@ -72,6 +75,32 @@ var tree_data = WIS_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 }]
 
 ```
+
+####buildCodeSearchParam
+
+构建字典表查询参数
+
+参数：
+1. name：过滤字段名
+1. value：过滤字段值
+
+调用:
+```javascript
+$('#jqxDropDownList').on('change', function (event)
+{     
+    var args = event.args;
+    if (args) {
+        // index represents the item's index.                      
+        var index = args.index;
+        var item = args.item;
+        // get item's label and value.
+        var label = item.label;
+        var value = item.value;
+        var code_param = WIS_EMAP_SERV.buildCodeSearchParam("XSBH",value);
+    } 
+});
+```
+
 
 ####getData
 
