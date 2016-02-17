@@ -43,7 +43,7 @@ $("#formContainer").emapForm({
     --
 
 ####Methods
-#####getValue
+- **getValue**
 
 获取表单数据,返回序列化的表单每个字段的数据
 
@@ -67,7 +67,7 @@ $("#formContainer").emapForm("getValue");
 }
 ```
 
-#####setValue
+- **setValue**
 
 给表单的指定字段赋值
 
@@ -95,7 +95,7 @@ $("#formContainer").emapForm("setValue", value);
 --
 ```
 
-#####saveUpload
+- **saveUpload**
 
 将表单上传组件内的临时文件保存为正式文件（在表单提交前调用）
 
@@ -113,7 +113,7 @@ $("#formContainer").emapForm("saveUpload");
 --
 ```
 
-#####showItem
+- **showItem**
 
 显示表单内的指定字段
 
@@ -132,7 +132,7 @@ $("#formContainer").emapForm("showItem", name);
 --
 ```
 
-#####hideItem
+- **hideItem**
 
 隐藏表单内的指定字段
 
@@ -144,6 +144,24 @@ $("#formContainer").emapForm("showItem", name);
 ```javascript
 var name = 'XXXX';
 $("#formContainer").emapForm("hideItem", name);
+```
+
+返回:
+```
+--
+```
+
+- **destroy**
+
+销毁表单实例
+
+参数: 
+
+    --  
+
+调用:
+```javascript
+$("#formContainer").emapForm("destroy");
 ```
 
 返回:
