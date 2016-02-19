@@ -24,7 +24,7 @@ var code_param = WIS_EMAP_SERV.buildCodeSearchParam("XSBH","3011222");
 
 
 
-//页面地址示例
+//只需要以页面包括模块在内的地址
 DX_CONFIG.PAGE_URL = "modules*student/apply.do";
 
 //获取表数据
