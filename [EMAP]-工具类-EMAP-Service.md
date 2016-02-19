@@ -13,11 +13,19 @@ WIS_EMAP_SERV 命名空间下，一组针对EMAP数据访问的工具类
 
 ####js 调用方式
 ```javascript
+//直接可被访问的URL地址
+DX_CONFIG.TREE_DATA_URL = "/doc/abc/aaa.do"
+
 //获取字典表数据
 var tree_data = WIS_EMAP_SERV.getCode(DX_CONFIG.TREE_DATA_URL);
 
 //构建字典表查询参数
 var code_param = WIS_EMAP_SERV.buildCodeSearchParam("XSBH","3011222");
+
+
+
+//页面地址示例
+DX_CONFIG.PAGE_URL = "modules*student/apply.do";
 
 //获取表数据
 var table_data = WIS_EMAP_SERV.getData(DX_CONFIG.PAGE_URL, "ActionID", QUERY_PARAMS);
