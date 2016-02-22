@@ -16,13 +16,11 @@ options可识别的字段有{title,content,callback，buttons,width,height}
 不重新定义按钮，按规范默认显示一个完成按钮(成功按钮样式)，在callback中传入，点完成按钮时执行的回调函数
 ```javascript
 
-BH_UTILS.bhWindow({
-                title:'这是一条提示成功的提醒',
-                content:'充满追求完美和誓不罢休的激情。',
-                callback:function(){
-                    alert('按钮的回调函数');
-                }
-            });
+BH_UTILS.bhWindow('内容','标题', null, null,
+    callback:function(){
+    alert('按钮的回调函数');
+  }
+});
 ```
 
 ####js 打开warning弹出框，并重新定义按钮
