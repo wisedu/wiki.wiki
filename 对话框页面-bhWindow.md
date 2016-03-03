@@ -48,6 +48,6 @@ BH_UTILS.bhWindow($("#AddDailog"),
 | title | 标题 | String | '' | 对话框显示的标题 |
 | buttons | 按钮集 | Array | [{text: '确定', className: 'bh-btn-primary', callback: null}] | 对话框中展示的按钮集 |
 | params | 弹窗参数 | Object | '' | 参见jqwidgets jqxwindow的帮助说明 |
-
+| callback | 默认确定按钮的回调事件| Function | '' |  |
 --
 ```
