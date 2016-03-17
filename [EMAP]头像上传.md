@@ -1,6 +1,6 @@
 # 头像裁剪组件
 
-** emap头像裁剪依赖第三方裁剪插件，在使用时需要先引入 **
+**emap头像裁剪依赖第三方裁剪插件，在使用时需要先引入**
 ```javascript
 <sctipt src="http://res.wisedu.com/bower_components/cropper/cropper.min.js"></script>
 ```
