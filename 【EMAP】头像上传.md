@@ -17,7 +17,7 @@ $('#container'),emapAvatarUpload({
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
 | width | 头像容器宽度 | Int | 100 | --- |
-| radio | 头像宽高比 | Num | 1 | --- |
+| ratio | 头像宽高比 | Num | 1 | --- |
 | token | token | String | --- | 已有头像传入 |
 | storeId | storeId | String | image | --- |
 | contextPath | 根路径 | String | /emap | --- |
