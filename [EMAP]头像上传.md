@@ -29,4 +29,4 @@ $('#container'),emapAvatarUpload({
 | defaultAvatar | 默认头像路径 | url | --- | 上传新头像时必填 |
 | type | 上传文件类型要求 | Array  | ---     | ---   |
 | size | 上传文件大小要求 | Int  | ---     | 单位KB |
-| onSubmit | 提交的回调 | func | --- | 默认参数token, ** 未上传时token为undefined ** |
+| onSubmit | 提交的回调 | func | --- | 默认参数token, **未上传时token为undefined** |
