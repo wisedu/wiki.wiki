@@ -33,7 +33,7 @@ $("#formContainer").emapForm({
 
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
-| model | 表单类型 | String | 'horizontal' | 可选值：<br>'horizontal' 水平表单，适用于较宽的场景<br> 'vertical' 竖直表单，适用于较窄的场景，如 侧边栏、弹框等
+| model | 表单类型 | String | 'h' | 可选值：<br>'h' 水平表单，适用于较宽的场景<br> 'v' 竖直表单，适用于较窄的场景，如 侧边栏、弹框等
 | root | emap上下文路径 | String | -- | -- |
 | data | 表单字段数据pageMeta | Object | -- | 一般由 `getModel()` 得到 |
 | readonly   | 是否为只读表单 | Boolean | false | -- |
