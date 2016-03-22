@@ -27,7 +27,7 @@ BH_UTILS.bhWindow('内容','标题', null, null,
 ```javascript
 BH_UTILS.bhWindow($("#AddDailog"), 
     "标题", 
-    buttons:[
+   [
         {text:'确认',className:'bh-btn-warning',callback:function(){
             alert("点击了确认按钮");
             return false; //可以阻止弹窗关闭
