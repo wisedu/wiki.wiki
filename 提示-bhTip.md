@@ -6,14 +6,17 @@ Tags: bh
 [TOC]
 
 ##概述
-options可识别的字段有{content,state,iconClass}
+options可识别的字段有{content,state,iconClass,onClosed}
 
 ##示例demo
 
 ####js 默认情况下显示tip为success类型
 ```javascript
 $.bhTip({
-    content: '评价成功!'
+    content: '评价成功!',
+    onClosed: function(){
+        alert("hello~");
+    }
 });
 ```
 
