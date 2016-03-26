@@ -13,8 +13,7 @@ options可识别的字段有{content,state,iconClass}
 ####js 默认情况下显示tip为success类型
 ```javascript
 $.bhTip({
-    content: '评价成功!',
-    iconClass: 'icon-check'
+    content: '评价成功!'
 });
 ```
 
@@ -23,7 +22,7 @@ $.bhTip({
 $.bhTip({
     content: '评价失败!',
     state: 'danger',
-    iconClass: 'icon-close'
+    iconClass: 'icon-close'//如：图标class：icon-check
 });
 ```
 
