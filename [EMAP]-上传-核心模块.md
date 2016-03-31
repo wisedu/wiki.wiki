@@ -107,6 +107,14 @@ $('#container').emapUploadCore('deleteTempFile', {
 $('#container').emapUploadCore('deleteFileByToken');
 ```
 
+- **reload**
+刷新token
+
+```javascript
+$('#container').emapUploadCore('reload');
+```
+
+
 
 - **saveTempFile**
 
@@ -137,3 +145,4 @@ $('#container').emapUploadCore('destroy');
     
 
     
+
