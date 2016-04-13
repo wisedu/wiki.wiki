@@ -17,7 +17,7 @@ options可识别的字段有{title,content,callback，buttons,width,height}
 ```javascript
 
 BH_UTILS.bhWindow('内容','标题', null, null,
-  function(){
+  function($dom){
     alert('按钮的回调函数');
   }
 });
