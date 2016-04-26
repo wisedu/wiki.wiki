@@ -43,7 +43,9 @@ $('#container').emapUploadCore({
 
 ####Event
 
-    --
+- **bh.file.upload.done**
+ 
+文件上传成功事件，参数data为文件信息
     
 ####Methods
 
