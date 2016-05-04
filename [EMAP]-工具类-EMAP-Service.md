@@ -250,7 +250,7 @@ var table_data = WIS_EMAP_SERV.getSearchModel(DX_CONFIG.PAGE_URL, "ActionID");
 参数: 
 
 ```
-pagePath：访问地址。如：ssrcglapp/*default/xqglywh/V_SS_ZS_XQGLY_QUERY.do
+pagePath：访问地址。如：*default/xqglywh/V_SS_ZS_XQGLY_QUERY.do
 ```
     
 
