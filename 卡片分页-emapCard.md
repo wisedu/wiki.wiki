@@ -55,38 +55,19 @@ $('#cardContainer').emapCard(options);
 ####Methods
 #####reload
 
-刷新表格数据
+刷新卡片数据
 
 参数:
 ```
 params
-说明：刷新表格时需要传递的参数
+说明：刷新卡片时需要传递的参数
 类型：Object
 默认值：{}
 ```
 
 调用:
 ```javascript
-$("#tableContainer").emapdatatable("reload", params);
-```
-
-#####checkedRecords
-
-表格带checkbox时，可以调用该方法返回已经选中的记录
-
-参数: 
-无
-    
-调用:
-```javascript
-$("#formContainer").emapdatatable("checkedRecords");
-```
-
-返回:
-```
-checkedRecords 
-说明：已经选中的记录
-类型：Array
+$("#cardContainer").emapCard("reload", params);
 ```
 
 
