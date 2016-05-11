@@ -23,12 +23,13 @@ var options = {
     pagePath: bs.api.pageModel,
     action: 'TABLE',
     template: cardTplView,
-    pageMode: 'advanced', //advanced simple
-    pageSizeOptions: [12, 24, 48, 96],
-    pageSize: 12,
-    cardBeforeRender: function(row){},
-    cardAfterRender: function(){},
-    params: {}
+
+    pageMode: 'advanced', //选填
+    pageSizeOptions: [12, 24, 48, 96],//选填
+    pageSize: 12,//选填
+    cardBeforeRender: function(row){},//选填
+    cardAfterRender: function(){},//选填
+    params: {}//选填
 };
 $('#cardContainer').emapCard(options);
 ```
