@@ -1,49 +1,36 @@
 
 ***
-#EMAP dataTable
+#EMAP card
 
 Tags: jqx emap
 
 [TOC]
 
 ##概述
-对接EMAP的表格渲染组件。
+卡片渲染组件。
 
 ##示例demo
 
 ####html
 ```html
-<div id="tableContainer"></div>
+<div id="cardContainer"></div>
 ```
 ####js
 ```javascript
 //插件选项设置
+var cardTplView = utils.loadCompiledPage('cardTpl');
 var options = {
-    pk: "WID",
-    url: url,//url和pagePath二选一
-    //pagePath: pagePath,
-    params: params,//必须
-    datamodel: datamodel,//必须 需要展示的数据列
-    action: 'TABLE',//必须
-    method: 'GET',//可选，默认'POST'//对接后台接口时请改为POST
-    pageable: true,//可选，默认true
-    customColumns: [//数组项如果有colIndex字段，则必须按照该字段从小到大顺序排列
-        { colIndex: 0, type: 'checkbox' },//序号从0开始
-        { colField: 'XSBH', type: 'link' },
-        {
-            colIndex: 'last', 
-            type: 'tpl', 
-            column: {
-                text: '操作',
-                cellsRenderer: function(row, column, value, rowData){
-                    return '<button>编辑</button>';
-                }
-            }
-        }
-    ],
-    sortable: true
+    pagePath: bs.api.pageModel,
+    action: 'TABLE',
+    template: cardTplView,
+    pageMode: 'advanced', //advanced simple
+    pageSizeOptions: [12, 24, 48, 96],
+    pageSize: 12,
+    cardBeforeRender: function(row){},
+    cardAfterRender: function(){},
+    params: {}
 };
-$('#tableContainer').emapdatatable(options);
+$('#cardContainer').emapCard(options);
 ```
 
 ##API
@@ -52,15 +39,14 @@ $('#tableContainer').emapdatatable(options);
 
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
-| pk | 数据主键字段 | String | WID | [选填] |
-| url | 请求表格数据的后台接口 | String | -- | url和pagePath二选一必填 |
-| pagePath | 请求表格数据页面地址 | String | -- | url和pagePath二选一必填 |
-| params | 请求参数 | Object | {} | [必须] |
-| datamodel   | 需要展示的表格列字段 | Array | -- | [必须] 一般为emap返回的数据模型|
+| pagePath | 请求表格数据页面地址 | String | -- | [必填] |
 | action | emap动作名 | String | -- | [必须] |
-| customColumns | 自定义表格列 | Array | -- | [选填] colIndex:该自定义位于表格第几列，从0开始，最后一列可以设置‘last’；  colField: 自定义列作用的列模型字段； type: 自定义列类型，支持checkbox，link，tpl。chekcbox不可定义colField参数，如果定义了colIndex，则customColumns数组必须按照colIndex值由小到大排序|
-| 其他参数 | jqxDataTable组件其他参数 |-- | -- | [选填] 请参见jqxDataTable官方api|
-
+| template| 卡片渲染模板 | String或模板对象 | -- | [必须] 可以是字符串，也可以是loadCompiledPage加载的模板 |
+| pageMode | 分页模式 | String | -- | advanced和simple 默认为advanced |
+| pageSizeOptions| 分页大小选项 | Array | -- | [选填] 默认值[12, 24, 48, 96] |
+| cardBeforeRender | 每个卡片渲染前执行的回调 | Function | -- | [选填] 回调参数为每行的数据对象 |
+| cardAfterRender | 卡片渲染结束执行的回调 | Function | -- | [选填] |
+| params | 请求参数 | Object | {} | [必须] |
 
 ####Events
     无
