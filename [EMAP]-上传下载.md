@@ -109,7 +109,7 @@ $('#container').emapFileUpload('getFileUrl');
 包含token下所有文件信息的json
     
 
-##上传头像
+##上传头像  （不再使用， 替代为头像裁剪组件）
 
 ###demo
 ####html
@@ -201,7 +201,6 @@ $('#container').emapFilePhoto('destroy');
 // 单张图片
 $('#container').emapSingleImageUpload({
     contextPath : contextPath,
-    type: ['jpg', 'png', 'bmp'],
     size: 2048,
     height : 150,
     width : 150
@@ -210,7 +209,6 @@ $('#container').emapSingleImageUpload({
 // 多张图片
 $('#container').emapImageUpload({
     contextPath : contextPath,
-    type: ['jpg', 'png', 'bmp'],
     size: 2048,
     limit: 2,
     height : 150,
@@ -221,12 +219,11 @@ $('#container').emapImageUpload({
 ###API
 ####Properties
 emapSingleImageUpload
-
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---   | ---   | ---   | ---     | ---   |
 | contextPath  | emap上下文路径 | --- | ---     | ---   |
 | storeId | emap storeId | ---  | image  | ---   |
-| type | 上传文件类型要求 | Array  | ['jpg', 'png', 'bmp']  | ---   |
+| type | 上传文件类型要求 | Array  | ['jpg', 'png', 'jpeg']  | ---   |
 | size | 上传文件大小要求 | Int  | 2048  | 单位KB |
 | width | 展示图片的宽度 | Int  | 200 | --- |
 | height | 展示图片的高度 | Int  | 150 | --- |
@@ -245,7 +242,7 @@ emapImageUpload
 | storeId | emap storeId | ---  | image  | ---   |
 | limit | 上传数量限制 | Int  | ---  | ---   |
 | multiple | 是否允许上传控件的多选 | Boolean  | false | ---   |
-| type | 上传文件类型要求 | Array  | ['jpg', 'png', 'bmp']  | ---   |
+| type | 上传文件类型要求 | Array  | ['jpg', 'png', 'jpeg']  | ---   |
 | size | 上传文件大小要求 | Int  | 2048  | 单位KB |
 | width | 展示图片的宽度 | Int  | 200 | --- |
 | height | 展示图片的高度 | Int  | 150 | --- |
@@ -300,7 +297,7 @@ url
 $('#container').emapFileDownload({
     contextPath : contextPath,
     mode : 'file',
-    token : '1234567890'
+    token : '1234567890
 });
 ```
 
