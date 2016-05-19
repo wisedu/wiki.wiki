@@ -26,7 +26,9 @@ var options = {
     datamodel: datamodel,//必须 需要展示的数据列
     action: 'TABLE',//必须
     method: 'GET',//可选，默认'POST'//对接后台接口时请改为POST
-    pageable: true,//可选，默认true
+    pageable: true,//可选，默认true,
+    schema: false, // 是否开启 记忆 自定义列， 如果开启，则contextPath必填
+    contextPath: '', //url
     customColumns: [//数组项如果有colIndex字段，则必须按照该字段从小到大顺序排列
         { colIndex: 0, type: 'checkbox' },//序号从0开始
         { colField: 'XSBH', type: 'link' },
