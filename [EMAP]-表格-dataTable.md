@@ -123,8 +123,7 @@ params
 
 ### export(params) 
 导出数据 
->
-
+>  
 {  
         root：'/emap'   ，// /[root]/sys/emapcomponent/imexport/export.do   
         app：调用导出的应用名称，必填  
