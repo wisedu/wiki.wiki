@@ -104,5 +104,38 @@ checkedRecords
 类型：Array
 ```
 
+##### selectColumnsExport (params)  
+选择列，并导出数据
+
+params
+
+>
+{  
+        root：'/emap'   
+        app：调用导出的应用名称，必填  
+	module：调用导出的模块名，必填   
+	page：调用导出的页面，必填  
+	action：调用导出的动作，必填  
+	analyse：自定义的导出过程分析服务，实现IImportAnalyse，选填  
+	write：自定义的导出写文件服务，实现IExportWrite，选填  
+        filename：自定义的导出文件名，选填   
+}
+
+### export(params) 
+导出数据 
+>
+
+{  
+        root：'/emap'   ，// /[root]/sys/emapcomponent/imexport/export.do   
+        app：调用导出的应用名称，必填  
+	module：调用导出的模块名，必填   
+	page：调用导出的页面，必填  
+	action：调用导出的动作，必填
+        colnames: 导出列 ,逗号分隔，大写
+	analyse：自定义的导出过程分析服务，实现IImportAnalyse，选填  
+	write：自定义的导出写文件服务，实现IExportWrite，选填  
+        filename：自定义的导出文件名，选填   
+}
+
 
 
