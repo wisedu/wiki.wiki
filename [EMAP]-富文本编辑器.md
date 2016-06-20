@@ -1,5 +1,16 @@
 # EMAP 富文本编辑器
 
+## 依赖项
+
+```html
+<link rel="stylesheet" href="http://res.wisedu.com/bower_components/summernote-0.8.1/dist/summernote-bs3.min.css">
+<link rel="stylesheet" href="http://res.wisedu.com/bower_components/summernote-0.8.1/dist/summernote.css">
+
+<script src="http://res.wisedu.com/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="http://res.wisedu.com/bower_components/summernote-0.8.1/dist/summernote.js"></script>
+```
+
+
 Tags： emap
 
 ##demo
