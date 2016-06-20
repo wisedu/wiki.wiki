@@ -1,4 +1,4 @@
-# EMAP 高级搜索
+# EMAP 富文本编辑器
 
 Tags： emap
 
@@ -6,7 +6,6 @@ Tags： emap
 ```javascript
 $('#container').emapEditor({
   contextPath: contextPath
-})
 });
 ```
 ##API
