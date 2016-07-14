@@ -8,7 +8,7 @@
 ##demo
 
 ```javascript
-$('#container'),emapAvatarUpload({
+$('#container').emapAvatarUpload({
     width: 100,
     ratio: 295/413,
     onSubmit: function(token){
