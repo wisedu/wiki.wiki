@@ -25,6 +25,7 @@ $('#container').emapEditor({
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---   | ---   | ---   | ---     | ---   |
 | contextPath | emap根路径 | -- | -- | -- |
+| fullFilePath | 是否将上传的图片和文件以绝对路径保存 | Boolean | false | 默认为相对路径 |
 |--    | --   | --   | --     | -- |
 
 其他配置参数和事件同 [summernote](http://summernote.org/deep-dive/#disable-shortcuts)
