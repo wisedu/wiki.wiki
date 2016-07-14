@@ -22,7 +22,7 @@ $('#container'),emapAvatarUpload({
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
 | width | 头像容器宽度 | Int | 100 | --- |
-| actualWidth | 头像的实际尺寸 | Int | -- | -- |
+| actualWidth | 头像的实际尺寸 | Int | -- | 可选 |
 | ratio | 头像宽高比 | Num | 1 | --- |
 | token | token | String | --- | 已有头像传入 |
 | storeId | storeId | String | image | --- |
