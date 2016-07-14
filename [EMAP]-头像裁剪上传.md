@@ -22,6 +22,7 @@ $('#container'),emapAvatarUpload({
 | 名称  | 描述 | 类型 | 默认值 | 备注 |
 | ---    | ---   | ---   | ---     | ---   |
 | width | 头像容器宽度 | Int | 100 | --- |
+| actualWidth | 头像的实际尺寸 | Int | -- | -- |
 | ratio | 头像宽高比 | Num | 1 | --- |
 | token | token | String | --- | 已有头像传入 |
 | storeId | storeId | String | image | --- |
@@ -30,3 +31,4 @@ $('#container'),emapAvatarUpload({
 | type | 上传文件类型要求 | Array  | ---     | ---   |
 | size | 上传文件大小要求 | Int  | ---     | 单位KB |
 | onSubmit | 提交的回调 | func | --- | 默认参数token, ** 未上传时token为undefined ** |
+
