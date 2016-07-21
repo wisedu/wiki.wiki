@@ -1,5 +1,4 @@
-# 让代码给自己说话 － javascript
-
+[参考：15 Ways to Write Self-documenting JavaScript](https://www.sitepoint.com/self-documenting-javascript/)
 ## 结构化
 
 ### 提取函数
@@ -178,13 +177,13 @@ if(imTricky) {
 ```
 
 
-# 数据渲染
+## 数据渲染
 - 对于页面上需要填充动态数据的部分，如卡片、列表等，要创建mock数据，并通过模板引擎渲染到页面上，动态数据不可以在html或viewconfig中写死。
 -  一个模块一个mock.js,mock数据写在mock.js里，不需要再新建单独的json文件
 - mock数据的接口统一封装在该功能模块的bs.js内，不能够直接将mock数据直接写在业务的js中
 
 
-# 前端页面交付
+## 前端页面交付
 前端页面开发完成后，交付给业务线的步骤：
 
 1. 确认config.js中THEME项为blue，保证所有前端交付的页面都是蓝色主题（后期通过ubase生成项目时可以避免此问题）
