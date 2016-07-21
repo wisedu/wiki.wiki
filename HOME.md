@@ -1,3 +1,5 @@
+# 让代码说话 － javascript
+
 [参考：15 Ways to Write Self-documenting JavaScript](https://www.sitepoint.com/self-documenting-javascript/)
 ## 结构化
 
