@@ -45,6 +45,7 @@ $('#container').emapFileUpload({
 | submit | 提交文件的回调 | callback | --     | -- |
 | done | 文件上传成功的回调 | callback | --     | -- |
 | fail | 上传失败的回调 | callback | --     | -- |
+| fileName   | 自定义的文件名称   | String   | --  | **仅在limit为1时生效** |
 |--    | --   | --   | --     | -- |
 
 ####Event
@@ -109,85 +110,6 @@ $('#container').emapFileUpload('getFileUrl');
 包含token下所有文件信息的json
     
 
-##上传头像  （不再使用， 替代为头像裁剪组件）
-
-###demo
-####html
-```html
-<div id="container"></div>
-```
-####js
-```javascript
-$('#container').emapFilePhoto({
-    contextPath : contextPath,
-    storeId : 'image',
-    type: ['jpg', 'png', 'bmp'],
-    size: 2048
-});
-```
-
-###API
-####Properties
-
-| 名称  | 描述 | 类型 | 默认值 | 备注 |
-| ---   | ---   | ---   | ---     | ---   |
-| contextPath  | emap上下文路径 | --- | ---     | ---   |
-| storeId | emap storeId | ---  | image  | ---   |
-| type | 上传文件类型要求 | Array  | ['jpg', 'png', 'bmp']  | ---   |
-| size | 上传文件大小要求 | Int  | 2048  | 单位KB |
-| token | 上传文件的token | String | ---    | （可选）编辑时传入，则显示token下的头像，不传则新建token |
-| submit | 提交文件的回调 | callback | --     | 默认参数 event ,data |
-| done | 文件上传成功的回调 | callback | --     | 默认参数 event ,data |
-| fail | 上传失败的回调 | callback | --     | 默认参数 event ,data |
-|--    | --   | --   | --     | -- |
-
-####Event
-
-    --
-    
-####Methods
-
-- **getFileToken**
-
-获取上传的头像的token
-参数：
-
-    --
-调用 :
-```javascript
-$('#container').emapFilePhoto('getFileToken');
-```
-返回：
-url
-
-
-
-- **saveTempFile**
-
-保存临时文件为正式文件，应当在其他保存操作前调用
-参数：
-
-    --
-调用 :
-```javascript
-$('#container').emapFilePhoto('saveTempFile');
-```
-返回：
-请求的response
-
-- destroy
-
-销毁当前实例
-参数：
-
-    --
-调用 :
-```javascript
-$('#container').emapFilePhoto('destroy');
-```
-返回：
-
-    --
     
 ##上传单张图片/ 上传多张图片
 
@@ -231,6 +153,7 @@ emapSingleImageUpload
 | submit | 提交文件的回调 | callback | --     | 默认参数 event ,data |
 | done | 文件上传成功的回调 | callback | --     | 默认参数 event ,data |
 | fail | 上传失败的回调 | callback | --     | 默认参数 event ,data |
+| fileName   | 自定义的文件名称   | String   | --  | **仅在单图片上传时有效** |
 |--    | --   | --   | --     | -- |
 
 
@@ -312,3 +235,4 @@ $('#container').emapFileDownload({
 | height | 展示图片的高度 | Int  | 150 | 只在mode为image时生效 |
 | token | 上传文件的token | String | ---    | 必填 |
 |--    | --   | --   | --     | -- |
+
