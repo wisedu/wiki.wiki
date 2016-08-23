@@ -45,7 +45,8 @@ $('#container').emapFileUpload({
 | submit | 提交文件的回调 | callback | --     | -- |
 | done | 文件上传成功的回调 | callback | --     | -- |
 | fail | 上传失败的回调 | callback | --     | -- |
-| fileName   | 自定义的文件名称   | String   | --  | **仅在limit为1时生效** |
+| fileName   | 自定义的文件名称   | String   | --  |
+| canPreviewPDH   | 是否可以预览pdf文件 | Boolean   | 默认 false  |**仅在limit为1时生效** |
 |--    | --   | --   | --     | -- |
 
 ####Event
