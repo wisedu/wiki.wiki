@@ -114,6 +114,25 @@ $("#formContainer").emapForm("saveUpload");
 --
 ```
 
+- **saveUploadSync**
+将表单上传组件内的临时文件保存为正式文件（**在表单提交前调用**）,此方法为异步过程，返回一个defer对象;
+
+
+参数： 
+  
+    --
+调用：
+```javascript
+  $("#formContainer").emapForm("saveUpload").done(function(res){
+    // do some thing
+    
+    /**
+    res 为数组， 数组元素为每个上传保存的回调数据，done方法只在所有上传都保存成功后触发
+    **/
+  })
+```
+
+
 - **showItem**
 
 显示表单内的指定字段
@@ -270,5 +289,6 @@ $("#formContainer").emapForm("requireItem"， name);
 var name = 'XXXX'; // name 可以为数组
 $("#formContainer").emapForm("getModel", false);  
 ```
+
 
 
