@@ -4,7 +4,7 @@ Tags: emap
 
 [TOC]
     
-上传组件分为5部分：
+上传组件分为：
 
 + 上传文件 emapFileUpload
 + 上传单张图片 emapSingleImageUpload
