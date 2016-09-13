@@ -7,7 +7,6 @@ Tags: emap
 上传组件分为5部分：
 
 + 上传文件 emapFileUpload
-+ 上传头像 emapFilePhoto
 + 上传单张图片 emapSingleImageUpload
 + 上传多张图片 emapImageUpload
 + 下载文件/图片 emapFileDownload
@@ -68,7 +67,7 @@ $('#container').emapFileUpload('getFileToken');
 返回：
 String token
 
-- **saveTempFile**
+- **saveTempFile** （待废弃， 请使用saveUpload方法）
 
 保存临时文件为正式文件，应当在其他保存操作前调用
 参数：
@@ -80,6 +79,30 @@ $('#container').emapFileUpload('saveTempFile');
 ```
 返回：
 请求的response
+
+- **saveUpload** 
+保存临时文件为正式文件，此方法为异步过程，返回一个defer对象
+
+参数： 
+  --
+  
+调用：
+```javascript
+$('#container').emapFileUpload('saveTempFile').done(function(res){
+  // do some thing
+  
+  /**
+   res 的格式为 
+   {
+      "success": true,
+      "token": "XXXXXXX",
+      "msg": "XXXXXXX"
+   }
+   若此时，token下没有文件，则返回token为“”，以避免无文件的空token被存入数据库
+   */
+});
+
+```
 
 - **destroy**
 
@@ -200,9 +223,33 @@ url
 
 获取token下已有的正式文件数组
 
-- **saveTempFile**
+- **saveTempFile** （待废弃， 请使用saveUpload方法代替）
 
 将token下的临时文件保存为正式文件，需要在其他保存操作前调用
+
+- **saveUpload** 
+保存临时文件为正式文件，此方法为异步过程，返回一个defer对象
+
+参数： 
+  --
+  
+调用：
+```javascript
+$('#container').emapSingleImageUpload('saveTempFile').done(function(res){
+  // do some thing
+  
+  /**
+   res 的格式为 
+   {
+      "success": true,
+      "token": "XXXXXXX",
+      "msg": "XXXXXXX"
+   }
+   若此时，token下没有文件，则返回token为“”，以避免无文件的空token被存入数据库
+   */
+});
+
+```
 
 - **destroy**
 
