@@ -123,7 +123,7 @@ $("#formContainer").emapForm("saveUpload");
     --
 调用：
 ```javascript
-  $("#formContainer").emapForm("saveUpload").done(function(res){
+  $("#formContainer").emapForm("saveUploadSync").done(function(res){
     // do some thing
     
     /**
