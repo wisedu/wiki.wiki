@@ -88,7 +88,7 @@ $('#container').emapFileUpload('saveTempFile');
   
 调用：
 ```javascript
-$('#container').emapFileUpload('saveTempFile').done(function(res){
+$('#container').emapFileUpload('saveUpload').done(function(res){
   // do some thing
   
   /**
@@ -235,7 +235,7 @@ url
   
 调用：
 ```javascript
-$('#container').emapSingleImageUpload('saveTempFile').done(function(res){
+$('#container').emapSingleImageUpload('saveUpload').done(function(res){
   // do some thing
   
   /**
