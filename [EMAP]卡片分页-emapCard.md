@@ -17,21 +17,21 @@ Tags: jqx emap
 ```
 ####js
 ```javascript
-var cardTplView = '<div class="sc-panel-user-1 bh-m-8">
-    <div class="sc-panel-user-1-image">
-        <img src="http://res.wisedu.com/scenes/public/images/demo/userPanel.jpg">
-    </div>
-    <div class="sc-panel-user-1-container bh-animate-all bh-animate-fast">
-        <div class="sc-panel-user-1-description">
-            <div class="sc-panel-user-1-header">
-                <div class="sc-panel-user-1-title">{{XM}}</div>
-                <div class="sc-panel-user-1-info">00021323 女 21岁</div>
-            </div>
-            <div class="sc-panel-user-1-category bh-mb-8">教育与心理学院 研究生</div>
-            <div class="sc-panel-user-1-content">朱小如毕业于南京市第五中学，2012年考入南京艺术学院，传媒学院，数字媒体</div>
-        </div>
-    </div>
-</div>';
+var cardTplView = '<div class="sc-panel-user-1 bh-m-8">' +
+    '<div class="sc-panel-user-1-image">' +
+    '    <img src="http://res.wisedu.com/scenes/public/images/demo/userPanel.jpg">' +
+    '</div>' +
+    '<div class="sc-panel-user-1-container bh-animate-all bh-animate-fast">' +
+    '    <div class="sc-panel-user-1-description">' +
+    '        <div class="sc-panel-user-1-header">' +
+    '            <div class="sc-panel-user-1-title">{{XM}}</div>' +
+    '            <div class="sc-panel-user-1-info">00021323 女 21岁</div>' +
+    '        </div>' +
+    '        <div class="sc-panel-user-1-category bh-mb-8">教育与心理学院 研究生</div>' +
+    '        <div class="sc-panel-user-1-content">朱小如毕业于南京市第五中学，2012年考入南京艺术学院，传媒学院，数字媒体</div>' +
+    '    </div>' +
+    '</div>' +
+'</div>';
 
 //插件选项设置
 var cardTplView = utils.loadCompiledPage('cardTpl');
@@ -85,5 +85,4 @@ params
 ```javascript
 $("#cardContainer").emapCard("reload", params);
 ```
-
 
